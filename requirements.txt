@@ -1,0 +1,9 @@
+# Prefer prebuilt binary wheels to avoid local compilation (Windows)
+# If a package has no wheel for your Python version, either install
+# Build Tools or use conda/miniconda to obtain prebuilt packages.
+--only-binary=:all:
+
+# Core runtime
+fastmcp<3
+mcp[cli]<2
+# Image processing dependencies removed (raster_to_svg tool deleted)

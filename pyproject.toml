@@ -1,0 +1,14 @@
+[project]
+name = "mcp-icon"
+version = "0.1.0"
+description = "一个简单的根据文本生成图标的 MCP 服务"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp<3",
+    "mcp[cli]<2",
+    # image/vectorization dependencies removed; raster_to_svg tool removed
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
